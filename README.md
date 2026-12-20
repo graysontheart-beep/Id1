@@ -25,6 +25,8 @@ cd ~/Downloads && sudo tar -xJf ps4-mesa.tar.xz -C / && sudo /opt/ps4-mesa/bin/p
 
 
 
+H="dl.flathub"; D="org"; flatpak remote-delete --force flathub; flatpak remote-add flathub "https://$H.$D/repo/flathub.flatpakrepo"
+flatpak install -y flathub org.vinegarhq.Sober
 
 
 
