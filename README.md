@@ -80,3 +80,11 @@ R600_DEBUG=nodcc flatpak run io.github.CoderDayton.nightcap
 cd ~/Downloads && sudo tar -xJf ps4-mesa.tar.xz -C / && sudo /opt/ps4-mesa/bin/ps4-mesa-enable
 
 
+
+
+
+
+
+
+cd ~/Downloads && chmod +x *Nightcap*.AppImage && R600_DEBUG=nodcc ./*Nightcap*.AppImage
+
