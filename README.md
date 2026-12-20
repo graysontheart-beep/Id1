@@ -18,8 +18,27 @@ df -h /home/kali/Games
 
 https://www.google.com/url?sa=i&source=web&rct=j&url=https://github.com/blue0x1/ps4-multiboot/releases
 
-
+pl
 
 cd ~/Downloads && sudo tar -xJf ps4-mesa.tar.xz -C / && sudo /opt/ps4-mesa/bin/ps4-mesa-enable
 
 
+
+
+
+
+
+
+
+cd ~/Downloads
+sudo tar -xJf ps4-mesa.tar.xz -C /
+sudo /opt/ps4-mesa/bin/ps4-mesa-enable
+sudo fallocate -l 2G /swapfile
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+sudo apt update && sudo apt install -y flatpak
+flatpak remote-add --if-not-exists flathub https://flathub.org
+flatpak install -y flathub org.vinegarhq.Sober
+sudo reboot
