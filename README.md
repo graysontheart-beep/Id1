@@ -16,8 +16,10 @@ df -h /home/kali/Games
 
     sudo mkdir -p /mnt/ps4 && sudo mount -t ufs -o ufstype=ufs2,rw /dev/mapper/ps4hdd /mnt/ps4 && ls /mnt/ps4/home
 
-https://www.google.com/url?sa=i&source=web&rct=j&url=https://github.com/blue0x1/ps4-multiboot/releases&ved=2ahUKEwi1mqrkq-KYAxUTSkEAHeJPNAUQy_kOegYIAgguEBw&opi=89978449&cd&psig=AOvVaw14mInSbhCjmq2oNuO6paO5&ust=1797868384161000
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://github.com/blue0x1/ps4-multiboot/releases
 
-sudo apt update && sudo apt install -y flatpak
-flatpak remote-add --if-not-exists flathub https://flathub.org
+
+
+cd ~/Downloads && sudo tar -xJf ps4-mesa.tar.xz -C / && sudo /opt/ps4-mesa/bin/ps4-mesa-enable
+
 
