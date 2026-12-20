@@ -42,3 +42,9 @@ sudo apt update && sudo apt install -y flatpak
 flatpak remote-add --if-not-exists flathub https://flathub.org
 flatpak install -y flathub org.vinegarhq.Sober
 sudo reboot
+
+
+H="dl.flathub"; D="org"; flatpak remote-delete --force flathub; flatpak remote-add flathub "https://$H.$D/repo/flathub.flatpakrepo"
+
+
+
