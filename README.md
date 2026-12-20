@@ -88,3 +88,14 @@ cd ~/Downloads && sudo tar -xJf ps4-mesa.tar.xz -C / && sudo /opt/ps4-mesa/bin/p
 
 cd ~/Downloads && chmod +x *Nightcap*.AppImage && R600_DEBUG=nodcc ./*Nightcap*.AppImage
 
+
+
+
+
+
+
+
+
+
+
+chmod +x Nightcap-x86_64.AppImage && R600_DEBUG=nodcc ./Nightcap-x86_64.AppImage
