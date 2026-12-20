@@ -67,6 +67,16 @@ H="dl.flathub"; D="org"; flatpak remote-delete --force flathub; flatpak remote-a
 
 
 
+
+
+R600_DEBUG=nodcc flatpak run io.github.CoderDayton.nightcap
+
+
+
+
+
+
+
 cd ~/Downloads && sudo tar -xJf ps4-mesa.tar.xz -C / && sudo /opt/ps4-mesa/bin/ps4-mesa-enable
 
 
