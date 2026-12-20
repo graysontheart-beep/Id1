@@ -10,3 +10,8 @@ echo '/mnt/ps4/home/games.img /home/kali/Games ext4 loop 0 0' | sudo tee -a /etc
 mkdir -p /home/kali/Games/flatpak ~/.local/share
 ln -sfn /home/kali/Games/flatpak ~/.local/share/flatpak
 df -h /home/kali/Games
+
+
+
+
+    sudo mkdir -p /mnt/ps4 && sudo mount -t ufs -o ufstype=ufs2,rw /dev/mapper/ps4hdd /mnt/ps4 && ls /mnt/ps4/home
