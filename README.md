@@ -99,3 +99,38 @@ cd ~/Downloads && chmod +x *Nightcap*.AppImage && R600_DEBUG=nodcc ./*Nightcap*.
 
 
 chmod +x Nightcap-x86_64.AppImage && R600_DEBUG=nodcc ./Nightcap-x86_64.AppImage
+
+
+
+
+
+
+
+
+
+
+
+
+
+mkdir -p ~/.config/mocktail
+cat << 'EOF' > ~/.config/mocktail/config.yaml
+graphics:
+  backend: opengl
+  vsync: off
+  frame_rate_limit: 60
+fflags:
+  DFIntTextureQualityOverride: 0
+  FFlagTextureQualityOverrideEnabled: true
+  FFlagDebugDisableDRS: false
+  DFIntDebugDynamicRenderResolutionMinWidth: 960
+  DFIntDebugDynamicRenderResolutionMinHeight: 540
+  FIntRenderShadowIntensity: 0
+  FFlagGlobalIllumination: false
+  DFFlagDebugRenderForceTechnologyVoxel: true
+EOF
+
+
+
+
+
+
